@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the exact released version."
+title: "Optimal dephasing schedules with individual return"
+authors:
+  - family-names: Zhou
+    given-names: Bo
+    orcid: "https://orcid.org/0009-0002-2407-244X"
+    affiliation: Shanghai Jiao Tong University
+license: Apache-2.0
+type: software

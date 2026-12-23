@@ -1,0 +1,1 @@
+The two scripts adapted from PalomarTemplate, commit 40509cb5b9a2721d6b662ad4f44dcb59e1b7d3b6, Apache-2.0. The comparator script fetches only the modules required here, without changing the verification. See PalomarTemplate-LICENSE.txt. The new proof package is licensed under Apache-2.0.

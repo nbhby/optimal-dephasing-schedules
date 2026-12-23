@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Clock.nested",
+    "Clock.counts",
+    "Clock.exact",
+    "Clock.log_cost",
+    "Clock.physical_optimum",
+    "Clock.separate",
+    "Clock.doubled"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

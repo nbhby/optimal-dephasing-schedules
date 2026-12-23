@@ -1,0 +1,47 @@
+{
+  "rows": [
+    [
+      0,
+      -5,
+      -3,
+      -1,
+      1,
+      -4,
+      -2,
+      0
+    ],
+    [
+      0,
+      2,
+      -3,
+      -1,
+      1,
+      3,
+      -2,
+      0
+    ],
+    [
+      0,
+      2,
+      4,
+      -1,
+      1,
+      3,
+      5,
+      0
+    ]
+  ],
+  "schedules": 9261,
+  "minimum": 168,
+  "minimizing_schedules": 36,
+  "optimal_common_private": [
+    [
+      28,
+      140
+    ]
+  ],
+  "repeated_common_private": [
+    252,
+    84
+  ]
+}

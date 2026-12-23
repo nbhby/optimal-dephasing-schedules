@@ -1,0 +1,203 @@
+# Author-confirmed metadata. No registry or journal acceptance is claimed.
+version: v0.4
+project:
+  name: Optimal dephasing schedules with individual return
+  description: For s labeled ports with steps p and p−n over n ticks, p and n coprime and 0<p<n,
+    one nested schedule realizes every row minimum of the same-sign Gaussian log loss. At fixed
+    n and private variance v>0, when s uₛ tends to infinity and uₛ/s tends to zero, every optimum
+    has vanishing common cost per port and limiting private cost v n(n²−1)/6. For odd n this is
+    twice the isolated optimum.
+  authors:
+  - Bo Zhou
+  responsible_maintainers:
+  - Bo Zhou
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.OC
+  - math-ph
+  msc2020:
+  - 90C27
+  - 60G15
+sources:
+- title: Optimal dephasing schedules with individual return
+  type: original-proof
+  relationship: other
+  id: sha256:46df45bbb143cbbbc007268c43f0728adcc6cc4fd93445fb66de35692c56b943
+  location: 23 December 2026, accompanying pdfLaTeX source main.tex
+  note: The manuscript and this standalone proof were developed together and remain unpublished.
+    The planned public formalization would be the first presentation of this specific result,
+    rather than a priority claim for its classical background.
+- title: Noiseless Quantum Codes
+  authors:
+  - Zanardi, P.
+  - Rasetti, M.
+  id: https://arxiv.org/abs/quant-ph/9705044
+  relationship: background
+  type: paper
+- title: Spectroscopy of cross-correlations of environmental noises with two qubits
+  authors:
+  - Szańkowski, Piotr
+  - Trippenbach, Marek
+  - Cywiński, Łukasz
+  id: https://arxiv.org/abs/1507.03897
+  relationship: background
+  type: paper
+- title: Sturmian words, Lyndon words and trees
+  authors:
+  - Jean Berstel
+  - Aldo de Luca
+  id: https://doi.org/10.1016/S0304-3975(96)00101-6
+  relationship: background
+  type: paper
+- title: Two-Way Rounding
+  authors:
+  - Donald E. Knuth
+  id: https://doi.org/10.1137/S0895480194264757
+  relationship: background
+  type: paper
+- title: Arithmetic tensor geometry
+  id: https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md
+  relationship: background
+  type: paper
+  note: Inspiration for arithmetic constraints and operational resources; not a premise of the formal theorem.
+related_formalizations:
+- id: sha256:a8bc1d7106615d858f810e636510ee15d65794b2e24cd18f91984c5d3f7f7891
+  relationship: builds-on
+  note: Prior internal proof development, including the earlier source modules. This package extracts
+    the relevant proofs into Solution.lean.
+status:
+  scope: Each port returns to mode zero up to phase. There is no transfer or feedback. Noise is
+    independent across ticks, with a common centered Gaussian and independent private Gaussians
+    per tick. Visibility takes the norm after averaging the product. The cost is −2 log visibility.
+    The formal period condition is p<n with coprime natural numbers, also covering the degenerate
+    period one. The limit equalities allow v=0. Inverse walks, finite crossover, gcd simplification
+    and the even-period sum are outside the recorded statements.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - Classical.choice
+  - Quot.sound
+  - propext
+  main_results:
+  - declaration: Clock.nested
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: Clock.counts
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: Clock.exact
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: Clock.log_cost
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: Clock.physical_optimum
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: Clock.separate
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+  - declaration: Clock.doubled
+    file: Solution.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+automation:
+  methods:
+  - method: agent
+    models:
+    - OpenAI GPT-6 family (Astra, predominant research contributor)
+    framework: Multi-agent ChatGPT research and Codex-assisted local proof extraction
+    tool_setup: AI-assisted mathematical development, Lean 4, Mathlib, Python, Lake Comparator and
+      pdfLaTeX.
+    prompting_notes: Select a narrow theorem, retain its operational hypotheses, give a proof and
+      audit it against the manuscript.
+    cost:
+      wall_time: not tracked
+      spend_usd: not tracked
+      hardware: local Windows workstation and remote model inference
+  spend_usd: not tracked
+  notes: Bo Zhou initiated and directed the broader research and coordinated the exploration.
+    Astra agents contributed substantially to formulation, derivations, examples, formalization,
+    literature searches and writing. The review is AI-led and machine-checked;
+    no independent full human proof review is claimed. Full historical model attribution is unavailable.
+fidelity:
+  divergences: Each port returns to mode zero up to phase. There is no transfer or feedback. Noise
+    is independent across ticks, with a common centered Gaussian and independent private Gaussians
+    per tick. Visibility takes the norm after averaging the product. The cost is −2 log visibility.
+    The formal period condition is p<n with coprime natural numbers, also covering the degenerate
+    period one. The limit equalities allow v=0. Inverse walks, finite crossover, gcd simplification
+    and the even-period sum are outside the recorded statements.
+review:
+  status: agent-reviewed
+  reviewers:
+  - Independent Astra AI agents on earlier drafts
+  - Codex on this extraction
+  notes: Earlier review addressed the underlying notes. The standalone extraction was locally checked
+    against the selected declarations. No human author verification or journal review is represented.
+alignment:
+  statements:
+  - source: Section 2, legality of nesting
+    lean: Clock.nested
+    module: Solution
+    status: proved
+  - source: Section 2, counts on each label
+    lean: Clock.counts
+    module: Solution
+    status: proved
+  - source: Theorem 1, attained minimum and counts
+    lean: Clock.exact
+    module: Solution
+    status: proved
+  - source: Equation (1), Gaussian expectation
+    lean: Clock.log_cost
+    module: Solution
+    status: proved
+  - source: Equations (1) and (2), optimum of negative log visibility
+    lean: Clock.physical_optimum
+    module: Solution
+    status: proved
+  - source: Theorem 2, both limits for every optimizer
+    lean: Clock.separate
+    module: Solution
+    status: proved
+  - source: Theorem 2, odd period
+    lean: Clock.doubled
+    module: Solution
+    status: proved
+acknowledgements: Lean, Mathlib and the PalomarTemplate project. Upstream software retains its own
+  licences.
